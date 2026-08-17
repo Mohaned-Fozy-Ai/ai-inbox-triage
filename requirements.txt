@@ -1,0 +1,5 @@
+# ai-inbox-triage — zero third-party runtime dependencies.
+# All runtime code uses Python 3.9+ standard library only.
+#
+# Development / testing only:
+pytest>=7.4

@@ -1,0 +1,197 @@
+==================================================
+  ai-inbox-triage — VERBATIM RUN OUTPUT
+  Captured: Tue Aug 18 00:59:38 EEST 2026
+  Python: Python 3.9.25
+==================================================
+
+--- DEMO RUN ---
+
+============================================================
+  AI Inbox Triage — DEMO RUN
+============================================================
+
+Backend : RuleClassifier (zero API key required)
+Input   : /agent/workspace/portfolio/ai-inbox-triage/sample_data/inbox.csv
+Output  : /agent/workspace/portfolio/ai-inbox-triage/output/
+
+Reading messages...
+  30 messages loaded.
+Classifying...
+  30 messages classified in 0.03s.
+
+Results written to /agent/workspace/portfolio/ai-inbox-triage/output/
+  triage.csv    — 30 rows
+  worklist.md   — prioritised Markdown
+  worklist.html — visual worklist
+
+Summary:
+  Critical messages : 2
+  Needs human review: 13
+
+  Category breakdown:
+    other                    9
+    shipping_issue           5
+    refund_request           4
+    order_status             3
+    product_question         3
+    complaint                3
+    spam                     3
+
+Running evaluation on gold-standard set...
+Running evaluation with RuleClassifier...
+
+============================================================
+  EVALUATION RESULTS
+============================================================
+  Overall accuracy : 93.3%  (42/45)
+  Runtime          : 0.03s
+
+  Category                  P      R     F1     N
+  -------------------- ------ ------ ------ -----
+  order_status         100.0% 100.0% 100.0%     7
+  refund_request        71.4% 100.0%  83.3%     5
+  shipping_issue       100.0%  88.9%  94.1%     9
+  product_question     100.0% 100.0% 100.0%     9
+  complaint            100.0%  80.0%  88.9%    10
+  spam                 100.0% 100.0% 100.0%     3
+  other                 66.7% 100.0%  80.0%     2
+
+  CONFUSION MATRIX (rows=true, cols=predicted)
+  true\pred             order_  refund  shippi  produc  compla    spam   other
+  order_status             [7]       ·       ·       ·       ·       ·       ·
+  refund_request             ·     [5]       ·       ·       ·       ·       ·
+  shipping_issue             ·       ·     [8]       ·       ·       ·     [1]
+  product_question           ·       ·       ·     [9]       ·       ·       ·
+  complaint                  ·     [2]       ·       ·     [8]       ·       ·
+  spam                       ·       ·       ·       ·       ·     [3]       ·
+  other                      ·       ·       ·       ·       ·       ·     [2]
+============================================================
+
+
+--- TEST RUN ---
+
+============================= test session starts ==============================
+platform linux -- Python 3.9.25, pytest-8.4.2, pluggy-1.6.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /agent/workspace/portfolio/ai-inbox-triage
+plugins: anyio-4.12.1
+collecting ... collected 116 items
+
+tests/test_arabic.py::TestNormaliseArabic::test_alef_variants_normalised PASSED [  0%]
+tests/test_arabic.py::TestNormaliseArabic::test_empty_string PASSED      [  1%]
+tests/test_arabic.py::TestNormaliseArabic::test_hamza_on_waw_normalised PASSED [  2%]
+tests/test_arabic.py::TestNormaliseArabic::test_hamza_on_ya_normalised PASSED [  3%]
+tests/test_arabic.py::TestNormaliseArabic::test_keyword_match_after_normalisation PASSED [  4%]
+tests/test_arabic.py::TestNormaliseArabic::test_pure_english_not_affected PASSED [  5%]
+tests/test_arabic.py::TestNormaliseArabic::test_tashkeel_stripped PASSED [  6%]
+tests/test_arabic.py::TestNormaliseArabic::test_ya_variant_normalised PASSED [  6%]
+tests/test_arabic.py::TestIsArabic::test_empty_string PASSED             [  7%]
+tests/test_arabic.py::TestIsArabic::test_mixed_below_threshold PASSED    [  8%]
+tests/test_arabic.py::TestIsArabic::test_pure_arabic_detected PASSED     [  9%]
+tests/test_arabic.py::TestIsArabic::test_pure_english_not_arabic PASSED  [ 10%]
+tests/test_arabic.py::TestDetectLanguage::test_arabic_message PASSED     [ 11%]
+tests/test_arabic.py::TestDetectLanguage::test_empty_string PASSED       [ 12%]
+tests/test_arabic.py::TestDetectLanguage::test_english_message PASSED    [ 12%]
+tests/test_arabic.py::TestDetectLanguage::test_mixed_message PASSED      [ 13%]
+tests/test_evaluate.py::TestLoadGoldStandard::test_ignores_invalid_categories PASSED [ 14%]
+tests/test_evaluate.py::TestLoadGoldStandard::test_loads_valid_gold_standard PASSED [ 15%]
+tests/test_evaluate.py::TestRunEvaluation::test_perfect_score PASSED     [ 16%]
+tests/test_evaluate.py::TestRunEvaluation::test_result_structure PASSED  [ 17%]
+tests/test_extract.py::TestOrderIdExtraction::test_arabic_order_reference PASSED [ 18%]
+tests/test_extract.py::TestOrderIdExtraction::test_multiple_order_ids_deduplicated PASSED [ 18%]
+tests/test_extract.py::TestOrderIdExtraction::test_no_order_id PASSED    [ 19%]
+tests/test_extract.py::TestOrderIdExtraction::test_order_id_with_hash PASSED [ 20%]
+tests/test_extract.py::TestOrderIdExtraction::test_order_id_with_prefix PASSED [ 21%]
+tests/test_extract.py::TestOrderIdExtraction::test_order_id_with_word_order PASSED [ 22%]
+tests/test_extract.py::TestAmountExtraction::test_dollar_amount PASSED   [ 23%]
+tests/test_extract.py::TestAmountExtraction::test_egp_amount PASSED      [ 24%]
+tests/test_extract.py::TestAmountExtraction::test_no_amount PASSED       [ 25%]
+tests/test_extract.py::TestAmountExtraction::test_usd_amount PASSED      [ 25%]
+tests/test_extract.py::TestEmailExtraction::test_email_in_body PASSED    [ 26%]
+tests/test_extract.py::TestEmailExtraction::test_multiple_emails PASSED  [ 27%]
+tests/test_extract.py::TestEmailExtraction::test_no_email PASSED         [ 28%]
+tests/test_extract.py::TestPhoneExtraction::test_egyptian_mobile PASSED  [ 29%]
+tests/test_extract.py::TestPhoneExtraction::test_email_not_captured_as_phone PASSED [ 30%]
+tests/test_extract.py::TestPhoneExtraction::test_international_phone PASSED [ 31%]
+tests/test_extract.py::TestTrackingExtraction::test_no_tracking PASSED   [ 31%]
+tests/test_extract.py::TestTrackingExtraction::test_ups_tracking PASSED  [ 32%]
+tests/test_extract.py::TestDateExtraction::test_iso_date PASSED          [ 33%]
+tests/test_extract.py::TestDateExtraction::test_slash_date PASSED        [ 34%]
+tests/test_extract.py::TestDateExtraction::test_written_date PASSED      [ 35%]
+tests/test_inbox_adapters.py::TestCsvInbox::test_arabic_content_preserved PASSED [ 36%]
+tests/test_inbox_adapters.py::TestCsvInbox::test_missing_required_column_raises PASSED [ 37%]
+tests/test_inbox_adapters.py::TestCsvInbox::test_multiple_rows PASSED    [ 37%]
+tests/test_inbox_adapters.py::TestCsvInbox::test_nonexistent_file_raises PASSED [ 38%]
+tests/test_inbox_adapters.py::TestCsvInbox::test_reads_valid_csv PASSED  [ 39%]
+tests/test_inbox_adapters.py::TestJsonInbox::test_nonexistent_file_raises PASSED [ 40%]
+tests/test_inbox_adapters.py::TestJsonInbox::test_reads_array_format PASSED [ 41%]
+tests/test_inbox_adapters.py::TestJsonInbox::test_reads_messages_key_format PASSED [ 42%]
+tests/test_inbox_adapters.py::TestJsonInbox::test_sender_field_alias PASSED [ 43%]
+tests/test_inbox_adapters.py::TestEmlInbox::test_empty_directory_returns_no_messages PASSED [ 43%]
+tests/test_inbox_adapters.py::TestEmlInbox::test_nonexistent_directory_raises PASSED [ 44%]
+tests/test_inbox_adapters.py::TestEmlInbox::test_reads_simple_eml PASSED [ 45%]
+tests/test_inbox_adapters.py::TestEmlInbox::test_strips_quoted_reply PASSED [ 46%]
+tests/test_llm_classifier.py::TestLlmClassifierSuccessPath::test_markdown_fenced_json_accepted PASSED [ 47%]
+tests/test_llm_classifier.py::TestLlmClassifierSuccessPath::test_valid_response_classified_correctly PASSED [ 48%]
+tests/test_llm_classifier.py::TestLlmClassifierFallback::test_fallback_on_completely_invalid_json PASSED [ 49%]
+tests/test_llm_classifier.py::TestLlmClassifierFallback::test_fallback_on_http_error PASSED [ 50%]
+tests/test_llm_classifier.py::TestLlmClassifierFallback::test_fallback_on_invalid_category PASSED [ 50%]
+tests/test_llm_classifier.py::TestLlmClassifierFallback::test_fallback_on_missing_required_key PASSED [ 51%]
+tests/test_llm_classifier.py::TestLlmClassifierFallback::test_fallback_on_network_error PASSED [ 52%]
+tests/test_llm_classifier.py::TestLlmClassifierFallback::test_fallback_on_timeout PASSED [ 53%]
+tests/test_llm_classifier.py::TestJsonRepair::test_array_returns_none PASSED [ 54%]
+tests/test_llm_classifier.py::TestJsonRepair::test_empty_string_returns_none PASSED [ 55%]
+tests/test_llm_classifier.py::TestJsonRepair::test_invalid_json_returns_none PASSED [ 56%]
+tests/test_llm_classifier.py::TestJsonRepair::test_json_embedded_in_text PASSED [ 56%]
+tests/test_llm_classifier.py::TestJsonRepair::test_json_repair_attempted_on_malformed PASSED [ 57%]
+tests/test_llm_classifier.py::TestJsonRepair::test_markdown_fenced_json PASSED [ 58%]
+tests/test_llm_classifier.py::TestJsonRepair::test_valid_json_parsed PASSED [ 59%]
+tests/test_llm_classifier.py::TestConfidenceGating::test_critical_urgency_needs_human PASSED [ 60%]
+tests/test_llm_classifier.py::TestConfidenceGating::test_low_confidence_needs_human PASSED [ 61%]
+tests/test_render.py::TestCsvWriter::test_arabic_content_preserved_in_csv PASSED [ 62%]
+tests/test_render.py::TestCsvWriter::test_csv_has_correct_columns PASSED [ 62%]
+tests/test_render.py::TestCsvWriter::test_multiple_rows_written PASSED   [ 63%]
+tests/test_render.py::TestCsvWriter::test_writes_csv_file PASSED         [ 64%]
+tests/test_render.py::TestMarkdownWriter::test_markdown_contains_urgency_sections PASSED [ 65%]
+tests/test_render.py::TestMarkdownWriter::test_needs_human_flagged_in_markdown PASSED [ 66%]
+tests/test_render.py::TestMarkdownWriter::test_writes_markdown_file PASSED [ 67%]
+tests/test_render.py::TestHtmlWriter::test_arabic_gets_rtl_attribute PASSED [ 68%]
+tests/test_render.py::TestHtmlWriter::test_creates_output_directory PASSED [ 68%]
+tests/test_render.py::TestHtmlWriter::test_english_no_rtl_attribute_in_body PASSED [ 69%]
+tests/test_render.py::TestHtmlWriter::test_html_escapes_special_chars PASSED [ 70%]
+tests/test_render.py::TestHtmlWriter::test_html_escaping_in_all_message_fields PASSED [ 71%]
+tests/test_render.py::TestHtmlWriter::test_html_is_valid_structure PASSED [ 72%]
+tests/test_render.py::TestHtmlWriter::test_writes_html_file PASSED       [ 73%]
+tests/test_rule_classifier.py::TestCategoryClassification::test_complaint_arabic PASSED [ 74%]
+tests/test_rule_classifier.py::TestCategoryClassification::test_complaint_english PASSED [ 75%]
+tests/test_rule_classifier.py::TestCategoryClassification::test_order_status_arabic PASSED [ 75%]
+tests/test_rule_classifier.py::TestCategoryClassification::test_order_status_english PASSED [ 76%]
+tests/test_rule_classifier.py::TestCategoryClassification::test_product_question_arabic PASSED [ 77%]
+tests/test_rule_classifier.py::TestCategoryClassification::test_product_question_english PASSED [ 78%]
+tests/test_rule_classifier.py::TestCategoryClassification::test_refund_request_arabic PASSED [ 79%]
+tests/test_rule_classifier.py::TestCategoryClassification::test_refund_request_english PASSED [ 80%]
+tests/test_rule_classifier.py::TestCategoryClassification::test_shipping_issue_arabic PASSED [ 81%]
+tests/test_rule_classifier.py::TestCategoryClassification::test_shipping_issue_damaged PASSED [ 81%]
+tests/test_rule_classifier.py::TestCategoryClassification::test_spam_arabic PASSED [ 82%]
+tests/test_rule_classifier.py::TestCategoryClassification::test_spam_detected PASSED [ 83%]
+tests/test_rule_classifier.py::TestUrgencyEscalation::test_arabic_fraud_triggers_critical PASSED [ 84%]
+tests/test_rule_classifier.py::TestUrgencyEscalation::test_chargeback_triggers_critical PASSED [ 85%]
+tests/test_rule_classifier.py::TestUrgencyEscalation::test_complaint_default_high PASSED [ 86%]
+tests/test_rule_classifier.py::TestUrgencyEscalation::test_follow_up_triggers_high PASSED [ 87%]
+tests/test_rule_classifier.py::TestUrgencyEscalation::test_fraud_triggers_critical PASSED [ 87%]
+tests/test_rule_classifier.py::TestUrgencyEscalation::test_lawyer_triggers_critical PASSED [ 88%]
+tests/test_rule_classifier.py::TestUrgencyEscalation::test_spam_is_low_urgency PASSED [ 89%]
+tests/test_rule_classifier.py::TestConfidenceGating::test_clear_message_high_confidence PASSED [ 90%]
+tests/test_rule_classifier.py::TestConfidenceGating::test_critical_always_needs_human PASSED [ 91%]
+tests/test_rule_classifier.py::TestConfidenceGating::test_high_confidence_clear_message_not_flagged PASSED [ 92%]
+tests/test_rule_classifier.py::TestConfidenceGating::test_low_confidence_needs_human PASSED [ 93%]
+tests/test_rule_classifier.py::TestSentimentDetection::test_negative_sentiment PASSED [ 93%]
+tests/test_rule_classifier.py::TestSentimentDetection::test_positive_sentiment PASSED [ 94%]
+tests/test_rule_classifier.py::TestLanguageDetection::test_arabic_message_detected PASSED [ 95%]
+tests/test_rule_classifier.py::TestLanguageDetection::test_english_message_detected PASSED [ 96%]
+tests/test_rule_classifier.py::TestClassifierRobustness::test_backend_label PASSED [ 97%]
+tests/test_rule_classifier.py::TestClassifierRobustness::test_empty_body PASSED [ 98%]
+tests/test_rule_classifier.py::TestClassifierRobustness::test_special_characters PASSED [ 99%]
+tests/test_rule_classifier.py::TestClassifierRobustness::test_very_long_message PASSED [100%]
+
+============================= 116 passed in 0.18s ==============================

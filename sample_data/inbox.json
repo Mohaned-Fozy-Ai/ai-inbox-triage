@@ -1,0 +1,25 @@
+{
+  "messages": [
+    {
+      "id": "j001",
+      "subject": "Order inquiry - #55789",
+      "from": "alice.wang@gmail.com",
+      "date": "2026-08-15",
+      "body": "Hello, I placed an order #55789 last week and I'm wondering when it will ship. I paid $65.00 and need it by Friday."
+    },
+    {
+      "id": "j002",
+      "subject": "استفسار عن الطلب",
+      "from": "khalid.saeed@email.com",
+      "date": "2026-08-15",
+      "body": "السلام عليكم. اريد الاستفسار عن حالة طلبي رقم 77123. دفعت 400 جنيه وما زلت انتظر. شكرا."
+    },
+    {
+      "id": "j003",
+      "subject": "Refund needed",
+      "from": "bob.smith@email.com",
+      "date": "2026-08-15",
+      "body": "Please process a refund for my order #44321. The blender I received does not work at all. I want my $95.00 back."
+    }
+  ]
+}

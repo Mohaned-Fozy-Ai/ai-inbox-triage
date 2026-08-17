@@ -1,0 +1,46 @@
+id,subject,from,date,body
+g001,Where is my order?,user1@test.com,2026-08-08,I placed order #12345 a week ago and it still hasn't arrived. When will it be delivered?
+g002,Still waiting for my package,user2@test.com,2026-08-08,My order #23456 was supposed to arrive 3 days ago. The tracking number 341234567890 shows no updates. Please help.
+g003,Order status update please,user3@test.com,2026-08-08,Can you tell me the status of order #34567? I need to know if it has shipped yet.
+g004,Package not delivered yet,user4@test.com,2026-08-08,It's been 10 days since I ordered. Order #45678. The estimated delivery was last Tuesday. Still nothing.
+g005,اين طلبي؟,user5@test.com,2026-08-08,مرحبا قمت بطلب رقم 56789 قبل اسبوع ولم يصل حتى الان. متى سيصل؟
+g006,متى يوصل الطلب؟,user6@test.com,2026-08-08,رقم الاوردر 67890 لسه ماجاش. طلبته من 5 ايام. ممكن تتبع الشحنة؟
+g007,Refund request,user7@test.com,2026-08-09,I want a refund for order #11111. The product is not what I expected. Please refund $45.00 to my card.
+g008,Money back please,user8@test.com,2026-08-09,I need my money back for order #22222. I paid $89.00 and the product is completely wrong. Please reverse the charge.
+g009,Cancel and refund,user9@test.com,2026-08-09,Please cancel my order #33333 and refund $120.00. I ordered by mistake and need the cancellation done today.
+g010,استرداد المبلغ,user10@test.com,2026-08-09,اريد استرداد مبلغ 200 جنيه للطلب رقم 44444. المنتج لم يكن كما هو موضح في الموقع.
+g011,ارجاع المبلغ - منتج غلط,user11@test.com,2026-08-09,وصلني منتج مختلف عن اللي طلبته. ارجع لي فلوسي 150 جنيه للطلب 55555.
+g012,Package arrived broken,user12@test.com,2026-08-10,My order #66666 arrived today with the item broken. The packaging was damaged. I want a replacement.
+g013,Wrong item delivered,user13@test.com,2026-08-10,I ordered a blue shirt but received a green one. Order #77777. Please send the correct item or refund $35.00.
+g014,Item missing from package,user14@test.com,2026-08-10,I received order #88888 but one of the items I ordered was missing from the box. Please send the missing item.
+g015,شحنة مكسورة,user15@test.com,2026-08-10,وصلت الشحنة رقم 99999 مكسورة. المنتج تالف تماما. ارجو ارسال بديل او رد المبلغ 300 جنيه.
+g016,منتج غلط وصلني,user16@test.com,2026-08-10,طلبت حقيبة سوداء ووصلت حمراء. رقم الطلب 10101. هذا غلط. ارجو التصحيح.
+g017,How do I use this product?,user17@test.com,2026-08-11,I just received my order but I'm not sure how to set it up. Can you send me the user manual or instructions?
+g018,Does this come in other colors?,user18@test.com,2026-08-11,I'm interested in buying the lamp (item #L234). Does it come in white or only black? What are the dimensions?
+g019,Is this compatible with my device?,user19@test.com,2026-08-11,Will the phone case for model X500 fit an X500 Pro? They look the same size but I want to confirm before ordering.
+g020,What is the warranty period?,user20@test.com,2026-08-11,I'm considering buying the blender. What is the warranty? Does it cover manufacturing defects? How do I claim warranty?
+g021,كيف استخدم المنتج؟,user21@test.com,2026-08-11,مرحبا. اشتريت الجهاز ولكن لا اعرف كيف اشغله. هل يوجد دليل استخدام؟
+g022,هل متوفر بمقاسات مختلفة؟,user22@test.com,2026-08-11,اريد ان اعرف هل الحذاء متوفر بمقاس 43؟ وهل يوجد ضمان على المنتج؟
+g023,This is the worst service ever,user23@test.com,2026-08-12,I am extremely disappointed with your service. The product quality is terrible and nobody answers my emails. This is completely unacceptable.
+g024,Very bad experience,user24@test.com,2026-08-12,Worst online shopping experience I've ever had. Poor quality product, terrible customer service. Never buying from here again.
+g025,I'm filing a complaint,user25@test.com,2026-08-12,I'm very unhappy with how my case has been handled. I've been ignored for two weeks. I will leave bad reviews everywhere and tell everyone to stay away from your store.
+g026,تجربة سيئة جدا,user26@test.com,2026-08-12,خدمة سيئة جدا. المنتج وصل تالف ولم يرد احد على رسائلي منذ اسبوع. انا غاضب جدا ومحبط.
+g027,شكوى رسمية,user27@test.com,2026-08-12,هذه تجربة مروعة. لن اشتري مرة اخرى واخبر كل الناس بعدم التعامل معكم. الخدمة فظيعة.
+g028,CHARGEBACK FILED TODAY,user28@test.com,2026-08-13,I have filed a chargeback with my bank today for order #54321 ($234.00). You have failed to respond to my previous emails. My lawyer has been informed.
+g029,Legal action warning,user29@test.com,2026-08-13,I will be contacting my lawyer and filing a fraud complaint if this is not resolved within 24 hours. Order #65432 for $445.00 never arrived.
+g030,نصب واحتيال,user30@test.com,2026-08-13,هذا نصب واحتيال. دفعت 500 جنيه ولم يصلني شيء. سوف اتوجه الى المحكمة واتواصل مع محامي.
+g031,احتياج محامي,user31@test.com,2026-08-13,لن اتسامح مع هذا. سوف اتصل بمحامي واذهب الى حقوق المستهلك اذا لم يحل الامر اليوم.
+g032,Win a free iPhone - claim now,spam1@promo.net,2026-08-14,Congratulations! You have won a free iPhone! Click here to claim your prize. Limited time offer expires midnight.
+g033,Exclusive deal - buy now,spam2@deals.net,2026-08-14,Buy now get 5 free! Exclusive limited time offer. Click the link to unsubscribe or claim your free gift today!
+g034,بريد احتيالي - جائزة مجانية,spam3@fake.com,2026-08-14,مبروك! انت الفائز بجائزة قيمتها الف دولار. اضغط هنا الان للمطالبة بجائزتك قبل انتهاء العرض.
+g035,General inquiry,user35@test.com,2026-08-15,Hi, I have a general question about your store policies. Can you please provide me with your contact information and business hours?
+g036,Other question,user36@test.com,2026-08-15,Hello, I wanted to ask about your loyalty program. Do you have a points system for repeat customers?
+g037,Following up on my order,user37@test.com,2026-08-15,Following up on order #76543. I sent an email last week but still no response. Where is my order? It's been 8 days.
+g038,Second email - no response,user38@test.com,2026-08-15,This is my second email. I still haven't received order #87654. The tracking says it's been delivered but it has not. Please resolve this.
+g039,Paypal dispute opened,user39@test.com,2026-08-16,I have opened a PayPal dispute for order #98765 ($178.00). I gave you a week to respond and heard nothing. The dispute will escalate in 3 days.
+g040,هل يوجد خصم للكميات الكبيرة؟,user40@test.com,2026-08-16,مرحبا. اريد ان اشتري كميات كبيرة من المنتج. هل يوجد خصم للجملة؟ وما هي اقل كمية للطلب؟
+g041,Broken seal on delivery,user41@test.com,2026-08-16,My package for order #11223 arrived with the seal broken. The product inside seems to have been tampered with. I want a full refund of $89.00.
+g042,Item delivered to wrong address,user42@test.com,2026-08-16,The tracking for order #22334 shows delivered but I never received it. The courier may have left it at the wrong house. Please investigate.
+g043,مشكلة في الشحن,user43@test.com,2026-08-17,الشحنة رقم 33445 وصلت الى عنوان غلط. اتصلت بشركة الشحن ولم يساعدوني. ارجو التدخل من جانبكم.
+g044,Product question - specifications,user44@test.com,2026-08-17,Can you tell me the exact specifications for the laptop stand item #LS890? Specifically the weight capacity and the height adjustment range?
+g045,Do you ship internationally?,user45@test.com,2026-08-17,I'm based in UAE. Do you ship to Dubai? What are the shipping costs and estimated delivery time to UAE?
