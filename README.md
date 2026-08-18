@@ -174,7 +174,7 @@ Runtime: 0.03 seconds for 45 messages on CPU.
 Mohaned Mohamed Fozy — Python automation & AI integration. Cairo, Egypt.
 
 GitHub: https://github.com/Mohaned-Fozy-Ai
-<!-- FILL: LinkedIn URL -->
+LinkedIn: https://www.linkedin.com/in/mohaned-fozy-automation
 
 ## License
 
